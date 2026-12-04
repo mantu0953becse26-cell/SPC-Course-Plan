@@ -1,1 +1,1 @@
-# SPC-Course-Plan
+# SPC Lab
